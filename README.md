@@ -504,6 +504,7 @@ U001, U002, and U003 already have borrowed books, so they will receive fines dep
 - **Plain-text passwords:** passwords are not encrypted, since there is no database.
 - **Date range:** the current date entered at startup cannot be earlier than 2026-11-18, the date of the embedded sample borrows.
 - **Console and basic GUI only:** the interface is limited to the console menus and a simple Swing window.
+- **One Book at a Time:** cannot select multiple books at a time.
 
 ---
 
