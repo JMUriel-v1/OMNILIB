@@ -449,47 +449,53 @@ U001, U002, and U003 already have borrowed books, so they will receive fines dep
 
 1. **Set Current Date**
    Date prompt shown once at the start.
-   *(insert screenshot)*
+
+   ![Set Current Date](screenshot/Set%20Current%20Date.png)
 
 2. **Login Screen**
    Login and registration for Admin and Users.
-   *(insert screenshot)*
+
+   ![Login Screen](screenshot/Login%20Screen.png)
 
 3. **Admin Book Overview**
    All books with total, available, and borrowed copies.
-   *(insert screenshot)*
+
+   ![Admin Book Overview](screenshot/Admin%20Book%20Overview.png)
 
 4. **User Book List**
    Books with availability only (no borrowed numbers).
-   *(insert screenshot)*
+
+   ![User Book List](screenshot/User%20Book%20List.png)
 
 5. **Borrow Confirmation**
    Confirmation prompt and receipt after borrowing.
-   *(insert screenshot)*
+
+   ![Borrow Confirmation](screenshot/Borrow%20Confirmation.png)
 
 6. **Borrow Limit Reached**
    Message shown when a user already holds 5 books.
-   *(insert screenshot)*
+
+   ![Borrow Limit Reached](screenshot/Borrow%20Limit%20Reached.png)
 
 7. **My Status with Fines**
    The user's borrowed books and unpaid fines.
-   *(insert screenshot)*
+
+   ![My Status with Fines](screenshot/My%20Status%20with%20Fines.png)
 
 8. **Process Return**
    The admin enters the return date; fines are applied and then cleared.
-   *(insert screenshot)*
+
+   ![Process Return](screenshot/Process%20Return.png)
 
 9. **Date Simulation**
    Fines shown for a chosen date without changing the current date.
-   *(insert screenshot)*
+
+   ![Date Simulation](screenshot/Date%20Simulation.png)
 
 10. **Search by Year**
     Search results when a year such as `1998` is entered.
-    *(insert screenshot)*
 
-11. **GUI Version**
-    Admin and User tabs in the Swing interface.
-    *(insert screenshot)*
+    ![Search by Year](screenshot/Search%20by%20Year.png)
 
 ---
 
