@@ -531,7 +531,7 @@ U001, U002, and U003 already have borrowed books, so they will receive fines dep
 | 3 | 25-08837 | Bugal, Leih Gabrielle B. | [Gabie19](https://github.com/Gabie19) |
 | 4 | 25-03148 | Castillo, J.Mark Uriel M. | [JMUriel-v1](https://github.com/JMUriel-v1) |
 
-**Repository Name:** `[Insert repository name]`
-**Link to Repository:** `[Insert repository link]`
+**Repository Name:** OMNILIB
+**Link to Repository:** https://github.com/JMUriel-v1/OMNILIB 
 
-Special thanks to **[Instructor Name]** for guiding the team through the OOP concepts needed to complete this project.
+Special thanks to **Valdez, Dominic Miko** for guiding the team through the OOP concepts needed to complete this project.
