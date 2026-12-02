@@ -9,7 +9,7 @@ College of Informatics and Computing Sciences, Batangas State University – The
 
 ## 2. Project Description
 
-**OmniLib** is a Java application that handles book circulation inside a library. **Users** (students) can register, browse and search the catalog, check whether a book is available, borrow books, and view their own borrowing status and fines. **Admins** (librarians) can view all books together with their availability and borrowed statistics, manage book records, monitor user accounts, process book returns, and apply overdue and damage fines.
+**OmniLib** is a Java system that handles book circulation inside a library. **Users** (students) can register, browse and search the catalog, check whether a book is available, borrow books, and view their own borrowing status and fines. **Admins** (librarians) can view all books together with their availability and borrowed statistics, manage book records, monitor user accounts, process book returns, and apply overdue and damage fines.
 
 The system comes in two versions that share the same classes: a **console version** and a **Swing GUI version**. It is built around the four main OOP principles (encapsulation, inheritance, abstraction, and polymorphism) to show how a real-world library can be modeled in code.
 
