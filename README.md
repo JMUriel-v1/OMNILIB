@@ -32,7 +32,7 @@ OmniLib addresses these problems by automating borrowing, returning, and fine co
 
 **General Objective**
 
-To develop a Java-based application that will help lend and organize books inside a library.
+To develop a Java-based system that will help lend and organize books inside a library.
 
 **Specific Objectives**
 
