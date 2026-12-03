@@ -1,4 +1,4 @@
-# 1. Project Title : # OmniLib: An Object-Oriented Book Circulation and Admin System 
+# 1. Project Title : OmniLib: An Object-Oriented Book Circulation and Admin System 
 
 **OOP 101 – Object-Oriented Programming** | Team **OmniDevs** | Section **IT-2111**
 College of Informatics and Computing Sciences, Batangas State University – The National Engineering University, Alangilan Campus
